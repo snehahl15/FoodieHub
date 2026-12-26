@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub | Login</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/login.css">
+</head>
+<body>
+
+<div class="container-fluid login-container">
+    <div class="row min-vh-100">
+
+        <!-- Left Side: Food Image -->
+        <div class="col-lg-6 food-section">
+            <div class="food-content">
+                <h1>FoodieHub 🍔</h1>
+                <h2>Good Food, Good Mood!</h2>
+                <p>Delicious food is just one click away.</p>
+            </div>
+        </div>
+
+        <!-- Right Side: Login Form -->
+        <div class="col-lg-6 d-flex justify-content-center align-items-center">
+            <div class="login-card">
+
+                <h2>Welcome Back!</h2>
+                <p class="subtitle">Login to continue your food journey.</p>
+
+                <form action="foodieHub" method="post">
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email"
+                               class="form-control"
+                               id="email"
+                               name="email"
+                               placeholder="Enter your email"
+                               required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <div class="input-group">
+                            <input type="password"
+                                   class="form-control"
+                                   id="password"
+                                   name="password"
+                                   placeholder="Enter your password"
+                                   required>
+                            <button class="btn btn-outline-secondary"
+                                    type="button"
+                                    onclick="togglePassword()">
+                                Show
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="d-flex justify-content-between mb-4">
+                        <div class="form-check">
+                            <input class="form-check-input"
+                                   type="checkbox"
+                                   id="rememberMe">
+                            <label class="form-check-label"
+                                   for="rememberMe">
+                                Remember me
+                            </label>
+                        </div>
+
+                        <a href="#" class="forgot-link">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn login-btn w-100">
+                        Login
+                    </button>
+
+                </form>
+
+                <p class="register-text">
+                    Don't have an account?
+                    <a href="register.html">Register here</a>
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function togglePassword() {
+        const password = document.getElementById("password");
+
+        if (password.type === "password") {
+            password.type = "text";
+        } else {
+            password.type = "password";
+        }
+    }
+</script>
+
+</body>
+</html>
